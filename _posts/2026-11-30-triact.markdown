@@ -1,0 +1,15 @@
+---
+layout: post
+title: "TriAct: Video Object Insertion with Action, Reaction, and Interaction"
+date: 2026-11-30 21:28:32 -0000
+priority: 10
+image: /images/triact_arxiv2026.png
+categories: research
+author: "Guofeng Zhang"
+venue: "arXiv preprint, 2026"
+paper: https://arxiv.org/abs/2612.00393
+project: https://richard-guofeng-zhang.github.io/TriAct/
+bibtex: /bibtex/triact_arxiv2026.txt
+authors: '<strong>Guofeng Zhang</strong>, Guoxian Song, Soo Ye Kim, Zhenghong Zhou, Yuqian Zhou, Hui Qu, Yijun Li, Xingtai Li, <a href="https://scholar.google.com/citations?user=FJ-huxgAAAAJ">Alan Yuille</a>, Zhe Lin, and He Zhang'
+---
+A responsive video object insertion framework that uses reference images, per-entity trajectories, and local captions to jointly generate an inserted subject's actions and the reactions of existing scene entities while preserving unrelated video content.
