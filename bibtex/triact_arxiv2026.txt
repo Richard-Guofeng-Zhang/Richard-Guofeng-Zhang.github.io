@@ -1,0 +1,9 @@
+@misc{zhang2026triactvideoobjectinsertion,
+      title={TriAct: Video Object Insertion with Action, Reaction, and Interaction},
+      author={Guofeng Zhang and Guoxian Song and Soo Ye Kim and Zhenghong Zhou and Yuqian Zhou and Hui Qu and Yijun Li and Xingtai Li and Alan Yuille and Zhe Lin and He Zhang},
+      year={2026},
+      eprint={2612.00393},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2612.00393},
+}
